@@ -1,0 +1,15 @@
+Colores:
+#A66C46 
+#3D5C71 
+#D8DDDF 
+#273545 
+#92AABE 
+
+Tipografías:
+- Títulos: Playfair
+- Texto: Source Sans
+
+Estilo:
+Minimalista 
+Uso:
+Colores suaves con contraste oscuro para destacar contenido.

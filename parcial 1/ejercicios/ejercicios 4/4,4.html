@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi página</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=Lavishly+Yours&display=swap" rel="stylesheet">
+
+
+    <style>
+            body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .contenedor {
+            position: relative;
+            height: 100vh;
+            background-image: url("orquesta.jpg"); 
+            background-size: cover;
+            background-position: center;
+        }
+
+        .fondo-oscuro {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-color: black;
+            opacity: 0.6;
+        }
+
+        .texto {
+            
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            text-align: center;
+        }
+
+        .nombre {
+            font-family: 'Lavishly Yours';
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .titulo {
+            font-family: 'bebas';
+            font-size: 40px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="contenedor">
+        <div class="fondo-oscuro"></div>
+
+        <div class="texto">
+            <h2 class="nombre">Ramin Nasimov</h2>
+            <h1 class="titulo">SPEAKER. LIFE COACH. AUTHOR.</h1>
+        </div>
+    </div>
+
+</body>
+</html>
